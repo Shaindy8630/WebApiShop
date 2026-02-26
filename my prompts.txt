@@ -1,0 +1,11 @@
+1.
+This is my User Repository. Please generate comprehensive Unit Tests for it. For each method, include both Happy Path and Unhappy Path. Ensure that each function has multiple types of tests, Please use Mocking
+2.
+Attached is an example of a Unit Test on a function arranged according to Arrange, Act and Assert.
+Prepare for me the tests you prepared according to the above example.
+3.
+Prepare for me all the Integration Tests for the attached User Repository, including HOOK tests before and after, 
+so that all the things that must happen will happen even in an error situation
+4.
+Add good hooks to the attached test.
+So that they will ensure the integrity of the DB and other data even in the event of an error or failure of the tests
